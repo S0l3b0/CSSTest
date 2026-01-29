@@ -1,0 +1,20 @@
+body{
+    background-color: #483d8b;
+    font-family: sans-serif;
+    padding: 30px;
+    text-align: center;
+    color: rgb(175, 175, 175);
+}
+.heading{
+    border: solid, 10px, rgb(144, 121, 251);
+    border-radius: 50px;
+    color: rgb(186, 85, 119);
+    font-size: 25px;
+    margin: 15px;
+}
+.subheading{
+    color:rgb(2, 168, 180);
+    text-decoration: underline;
+    font-size: 20px;
+    font-style: italic;
+}   
